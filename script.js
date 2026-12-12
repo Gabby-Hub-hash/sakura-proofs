@@ -4,8 +4,8 @@
       Use the PUBLISHABLE key (sb_publishable_...) ONLY. NEVER paste the SECRET key (sb_secret_...).
    2) PASTE Sakura's Facebook / Messenger link in FACEBOOK_LINK.
    ========================================================= */
-const SUPABASE_URL = "PASTE_YOUR_SUPABASE_URL_HERE";          // e.g. https://abcdxyz.supabase.co
-const SUPABASE_ANON_KEY = "PASTE_YOUR_PUBLISHABLE_KEY_HERE"; // the key starting with sb_publishable_
+const SUPABASE_URL = "https://qnbuaeidvdpqvlujovtp.supabase.co/rest/v1/";          // e.g. https://abcdxyz.supabase.co
+const SUPABASE_ANON_KEY = "sb_publishable_ipXx64MfmzMoHtk9gDxjdQ_3_IBM2Q1"; // the key starting with sb_publishable_
 const FACEBOOK_LINK = "https://m.me/YOUR_FACEBOOK_USERNAME";  // e.g. https://m.me/sakura.roblox
 
 const CATEGORIES = ["Payments", "Feedback", "Accounts Sold", "Deliveries"]; // edit to add/remove categories
