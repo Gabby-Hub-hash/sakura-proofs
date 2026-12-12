@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SAKURA | Legit Roblox Accounts with Proofs</title>
+  <meta name="description" content="Legit Roblox accounts, no scam, with proofs. Trusted Roblox account seller in the Philippines." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ===================== PUBLIC SITE (what buyers see) ===================== -->
+<div id="publicSite">
+
+  <!-- HERO. EDIT: tagline, bio, badges (keep only badges that are TRUE) -->
+  <header class="hero">
+    <div class="avatar" role="img" aria-label="Sakura profile photo placeholder">🌸</div>
+    <h1 class="brand">SAKURA</h1>
+    <p class="tagline">Legit Roblox Accounts - No Scam, With Proofs</p>
+    <p class="bio">Trusted Roblox Account Seller Since 2024</p>
+    <ul class="badges">
+      <li>✅ 100+ Accounts Sold</li><li>🛡️ 100% Legit</li><li>📸 With Proofs</li><li>⚡ Fast Transaction</li>
+    </ul>
+    <div class="hero__btns">
+      <a class="btn btn--main" href="#proofs">View Proof of Success</a>
+      <a class="btn btn--ghost" data-fb target="_blank" rel="noopener">Message Sakura on Facebook</a>
+    </div>
+  </header>
+
+  <!-- SELLER INFO -->
+  <section class="sec" id="seller">
+    <h2>About the Seller</h2>
+    <div class="info">
+      <p><strong>Seller:</strong> Sakura</p>
+      <p><strong>Sells:</strong> Roblox Accounts (Blox Fruits, Pet Simulator, Murder Mystery, etc.)</p>
+      <p><strong>Location:</strong> Philippines</p>
+      <p><strong>Contact:</strong> <a data-fb target="_blank" rel="noopener">Facebook / Messenger</a></p>
+    </div>
+    <h3>Why trust Sakura?</h3>
+    <ul class="checks">
+      <li>All transactions have screenshot proof.</li>
+      <li>Every account is checked before selling.</li>
+      <li>Sakura guides you after your purchase.</li>
+    </ul>
+  </section>
+
+  <!-- PROOF GALLERY (filled by script.js from Supabase) -->
+  <section class="sec sec--tint" id="proofs">
+    <h2>Proof of Success</h2>
+    <div class="filters" id="filters"></div>
+    <p class="count" id="count" aria-live="polite"></p>
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty" hidden>No proofs uploaded yet. Check back soon!</p>
+  </section>
+
+  <!-- HOW TO ORDER -->
+  <section class="sec" id="order">
+    <h2>How to Order</h2>
+    <ol class="steps">
+      <li><strong>Message Sakura</strong><span>Tell her which game account you want.</span></li>
+      <li><strong>Choose Account &amp; Pay</strong><span>Confirm the account, then send payment.</span></li>
+      <li><strong>Receive Account Details</strong><span>Get your login details and a guide to secure it.</span></li>
+    </ol>
+  </section>
+
+  <!-- AVAILABLE ACCOUNTS. EDIT: copy a <article class="acct"> block to add more -->
+  <section class="sec sec--tint" id="accounts">
+    <h2>Available Accounts</h2>
+    <div class="accts">
+      <article class="acct"><h3>Blox Fruits Account</h3><p>EDIT: level, fruits, price.</p><a class="btn btn--main" data-fb target="_blank" rel="noopener">Ask about this</a></article>
+      <article class="acct"><h3>Pet Simulator Account</h3><p>EDIT: pets, gems, price.</p><a class="btn btn--main" data-fb target="_blank" rel="noopener">Ask about this</a></article>
+      <article class="acct"><h3>Murder Mystery Account</h3><p>EDIT: godlies, price.</p><a class="btn btn--main" data-fb target="_blank" rel="noopener">Ask about this</a></article>
+    </div>
+  </section>
+
+  <!-- FAQ. EDIT the answers to match Sakura's real policy -->
+  <section class="sec" id="faq">
+    <h2>Frequently Asked Questions</h2>
+    <details><summary>Is this legit?</summary><p>Yes. Check the Proof of Success section above for real transaction screenshots.</p></details>
+    <details><summary>What if I get scammed?</summary><p>Review the proofs first, and only pay after the account details are confirmed in chat. Message Sakura if anything feels unclear.</p></details>
+    <details><summary>Can I change the password after buying?</summary><p>Yes, and you should. Sakura will guide you in securing the account.</p></details>
+    <details><summary>Do you give warranty?</summary><p>EDIT: write Sakura's real warranty policy here.</p></details>
+  </section>
+
+  <!-- CLIENT FEEDBACK. EDIT: replace with REAL feedback from buyers -->
+  <section class="sec sec--tint" id="feedback">
+    <h2>Client Feedback</h2>
+    <div class="quotes">
+      <blockquote>“EDIT: paste a real buyer message here.”<cite>- Buyer name</cite></blockquote>
+      <blockquote>“EDIT: paste a real buyer message here.”<cite>- Buyer name</cite></blockquote>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>🌸 SAKURA - Legit Roblox Accounts</p>
+    <p class="small">Not affiliated with Roblox Corporation.</p>
+    <button class="owner-link" id="ownerBtn" type="button">Owner Login</button>
+  </footer>
+</div>
+
+<!-- ===================== OWNER DASHBOARD (hidden until login) ===================== -->
+<div id="dashboard" hidden>
+  <header class="dash-top">
+    <h1>🌸 Owner Dashboard</h1>
+    <div><button class="btn btn--ghost" id="viewSiteBtn" type="button">View site</button> <button class="btn btn--main" id="logoutBtn" type="button">Logout</button></div>
+  </header>
+  <main class="dash">
+    <p class="stat">Total Proofs: <strong id="total">0</strong></p>
+
+    <form id="uploadForm" class="panel">
+      <h2>Upload a Proof</h2>
+      <label>Image <input type="file" id="upFile" accept="image/png,image/jpeg,image/webp" required /></label>
+      <label>Title <input type="text" id="upTitle" maxlength="120" required /></label>
+      <label>Description <textarea id="upDesc" rows="3" maxlength="500"></textarea></label>
+      <label>Category <select id="upCat" required></select></label>
+      <button class="btn btn--main" id="upBtn" type="submit">Upload</button>
+      <p class="msg" id="upMsg" aria-live="polite"></p>
+    </form>
+
+    <h2>All Proofs</h2>
+    <div class="list" id="list"></div>
+  </main>
+</div>
+
+<!-- ===================== DIALOGS ===================== -->
+<dialog id="loginDialog">
+  <form id="loginForm" class="dlg">
+    <h2>Owner Login</h2>
+    <label>Email <input type="email" id="lgEmail" autocomplete="username" required /></label>
+    <label>Password <input type="password" id="lgPass" autocomplete="current-password" required /></label>
+    <p class="msg" id="lgMsg" aria-live="polite"></p>
+    <div class="dlg__btns"><button class="btn btn--ghost" type="button" data-close>Cancel</button><button class="btn btn--main" type="submit">Login</button></div>
+  </form>
+</dialog>
+
+<dialog id="editDialog">
+  <form id="editForm" class="dlg">
+    <h2>Edit Proof</h2>
+    <label>Title <input type="text" id="edTitle" maxlength="120" required /></label>
+    <label>Description <textarea id="edDesc" rows="3" maxlength="500"></textarea></label>
+    <label>Category <select id="edCat" required></select></label>
+    <p class="msg" id="edMsg" aria-live="polite"></p>
+    <div class="dlg__btns"><button class="btn btn--ghost" type="button" data-close>Cancel</button><button class="btn btn--main" type="submit">Save</button></div>
+  </form>
+</dialog>
+
+<dialog id="lightbox" class="lb">
+  <button class="lb__x" type="button" data-close aria-label="Close">✕</button>
+  <img id="lbImg" alt="" />
+  <div class="lb__txt"><span class="badge" id="lbCat"></span><h3 id="lbTitle"></h3><p class="small" id="lbDate"></p><p id="lbDesc"></p></div>
+</dialog>
+
+<!-- Supabase library (pinned version) then our code -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.58.0/dist/umd/supabase.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
